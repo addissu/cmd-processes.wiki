@@ -179,9 +179,11 @@ systemd─┬─ModemManager─┬─{gdbus}
         └─zeitgeist-fts─┬─cat
                         ├─{gdbus}
                         └─{gmain}
-for a visualization 
+for a visualization of process inheritance 
 
-   
+    su 
+   cat/etc/passwd
+
 *    
 *    
 *    
